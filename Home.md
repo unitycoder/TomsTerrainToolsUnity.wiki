@@ -1,5 +1,8 @@
 Welcome to the Toms TerrainTools - Unity wiki!
 
+### Original Docs
+- https://web.archive.org/web/20200724223550/http://lemuria.org/Unity/TTT/
+
 ## Tutorials ##
 
 ### WorldMachine ###
